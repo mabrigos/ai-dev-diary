@@ -1,0 +1,12 @@
+# System Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS generated files
+.Spotlight-V100
+.Trashes
+ehthumbs.db
